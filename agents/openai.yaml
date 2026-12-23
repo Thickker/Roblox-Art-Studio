@@ -1,0 +1,13 @@
+interface:
+  display_name: Roblox Art Studio
+  short_description: ออกแบบ UI แมพ โมเดล สีและแสงใน Roblox กับ Blender
+  default_prompt: ใช้ $roblox-art-studio ออกแบบร้านกาแฟพร้อม HUD มือถือและพาเลตสีธรรมชาติ
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
